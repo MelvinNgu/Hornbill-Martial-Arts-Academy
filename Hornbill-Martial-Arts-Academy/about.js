@@ -6,12 +6,12 @@ btn.addEventListener('click', () => {
 });
 
 const coaches = [
-  ['Mauricio Gomez', 'Gym Owner / Head Martial Arts Coach', 'Coaches in all martial arts. 4th Dan Black Belt - Judo, 3rd Dan Black Belt - Jiu-jitsu, 1st Dan Black Belt - Karate. Accredited Muay Thai Coach.'],
-  ['Vannessa Peter', 'Assistant Martial Arts Coach', '5th Dan Karate.'],
-  ['Azwan Ahmad', 'Assistant Martial Arts Coach', '2nd Dan Black Belt - Jiu-jitsu, 1st Dan Black Belt - Judo.'],
-  ['Jayziah Wan', 'Assistant Martial Arts Coach', 'Accredited Muay Thai Coach, 3rd Dan Black Belt - Karate.'],
-  ['Sakinah Ali', 'Fitness Coach', 'BSc in Sports Science. Qualified in Health and Nutrition. Specialises in strength and conditioning for combat athletes.'],
-  ['Harpreet Kaur', 'Fitness Coach', 'BSc in Physiotherapy, MSc in Sports Science.']
+  { name: "Mauricio Gomez", role: "Gym Owner / Head Martial Arts Coach", photo: "images/coach1.jpg" },
+  { name: "Vannesa Peter",  role: "Assistant Martial Arts Coach",         photo: "images/coach2.jpg" },
+  { name: "Azwan Ahmad",    role: "Assistant Martial Arts Coach",         photo: "images/coach3.jpg" },
+  { name: "Jayziah Wan",    role: "Assistant Martial Arts Coach",         photo: "images/coach4.jpg" },
+  { name: "Sakinah Ali",    role: "Fitness Coach",                        photo: "images/coach5.jpg" },
+  { name: "Harpreet Kaur",  role: "Fitness Coach",                        photo: "images/coach6.jpg" }
 ];
 const box = document.getElementById('coaches');
 
