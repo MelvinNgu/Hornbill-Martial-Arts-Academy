@@ -11,7 +11,7 @@ const coaches = [
   ['Azwan Ahmad', 'Assistant Martial Arts Coach', '2nd Dan Black Belt - Jiu-jitsu, 1st Dan Black Belt - Judo.', 'images/coach3.jpg'],
   ['Jayziah Wan', 'Assistant Martial Arts Coach', 'Accredited Muay Thai Coach, 3rd Dan Black Belt - Karate.', 'images/coach4.jpg'],
   ['Sakinah Ali', 'Fitness Coach', 'BSc in Sports Science. Qualified in Health and Nutrition. Specialises in strength and conditioning for combat athletes.', 'images/coach5.jpg'],
-  ['Harpreet Kaur', 'Fitness Coach', 'BSc in Physiotherapy, MSc in Sports Science.', 'images/coach6.jpeg']
+  ['Harpreet Kaur', 'Fitness Coach', 'BSc in Physiotherapy, MSc in Sports Science.', 'images/coach6.jpg']
 ];
 const box = document.getElementById('coaches');
 
