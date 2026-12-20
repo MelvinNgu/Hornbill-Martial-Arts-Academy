@@ -1,10 +1,10 @@
 /* Hornbill Martial Arts Academy - shared stylesheet */
 * { box-sizing: border-box; }
-body { margin: 0; font-family: Arial, Helvetica, sans-serif; background: #151515; color: #f2f2f2; line-height: 1.5; }
+body { margin: 0; font-family: "Segoe UI", system-ui, sans-serif; background: #151515; color: #f2f2f2; line-height: 1.5; }
 a { color: #2ee6a6; }
-h1 { margin: .5rem 0; }
-h2 { margin: 1.5rem 0 .5rem; }
-h3 { margin: 0 0 .25rem; }
+h1 { margin: .5rem 0; font-size: clamp(34px, 6vw, 56px); font-weight: 800; letter-spacing: -.02em; line-height: 1.15; color: #fff; }
+h2 { margin: 1.5rem 0 .5rem; font-weight: 800; color: #fff; }
+h3 { margin: 0 0 .25rem; font-size: 20px; font-weight: 800; color: #fff; }
 
 /* header + navigation */
 header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; padding: .75rem 1rem; background: #d0d0d0; }
@@ -17,7 +17,7 @@ nav a[aria-current] { color: #0b6b4a; text-decoration: underline; }
 
 /* layout */
 main { max-width: 960px; margin: auto; padding: 1rem; }
-.photo { display: grid; place-items: center; min-height: 180px; background: #ddd; color: #333; border-radius: 6px; }
+.photo { display: grid; place-items: center; min-height: 220px; background: #ddd; color: #333; border-radius: 20px; }
 .grid { display: grid; gap: 1rem; }
 .row { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
 .card { border: 1px solid #555; border-radius: 8px; padding: 1rem; margin: .75rem 0; background: #1f1f1f; }
@@ -29,9 +29,7 @@ main { max-width: 960px; margin: auto; padding: 1rem; }
 .btn:hover { background: #0e9468; }
 .btn:disabled { background: #333; border-color: #666; cursor: default; }
 .chips { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
-.chip { background: none; color: #fff; border: 2px solid #fff; padding: .4rem 1rem; border-radius: 2rem; font-size: 1rem; text-decoration: none; cursor: pointer; }
-.chip.active { background: #0b7a56; border-color: #2ee6a6; }
-
+.btn:hover { background: #0b7a56; border-color: #5DCAA5; box-shadow: 0 0 0 2px #2ee6a6; color: #5DCAA5; }
 /* forms */
 label { display: block; margin-top: 1rem; }
 input { width: 100%; padding: .7rem; border: 2px solid transparent; border-radius: 6px; font-size: 1rem; }
@@ -45,9 +43,18 @@ footer { padding: 1rem; text-align: center; background: #0d0d0d; border-top: 2px
 footer a { margin: 0 .5rem; }
 
 @media (min-width: 768px) {
+  .photo { min-height: 400px; }
   .menu-btn { display: none; }
   nav, nav.open { display: flex; width: auto; gap: 1.5rem; }
   nav a { padding: 0; }
   .grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
   form { max-width: 480px; }
 }
+
+/* hover  */
+.chip:hover { background: none; border-color: #2ee6a6; }
+nav a:hover { color: #0b6b4a; text-decoration: underline; }
+.card:hover { border-color: #2ee6a6; }
+
+h1 + p { font-size: clamp(18px, 3vw, 24px); color: #5DCAA5; }
+.btn { color: #5DCAA5; font-weight: 600; }
