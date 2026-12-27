@@ -76,3 +76,5 @@ nav a:hover { color: #0b6b4a; text-decoration: underline; }
 
 h1 + p { font-size: clamp(18px, 3vw, 24px); color: #5DCAA5; }
 .btn { color: #5DCAA5; font-weight: 600; }
+
+.hero { width: 100%; height: auto; display: block; border-radius: 6px; }
